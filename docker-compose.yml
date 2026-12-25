@@ -1,0 +1,10 @@
+services:
+  copilot:
+    build: .
+    image: ai-knowledge-copilot:local
+    ports:
+      - "127.0.0.1:${APP_PORT:-8081}:8080"
+    env_file:
+      - path: .env
+        required: false
+    restart: unless-stopped

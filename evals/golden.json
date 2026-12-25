@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Why does creating a booking return 409 Conflict for resource R-102?",
+    "expected_paths": ["booking-conflicts.md"]
+  },
+  {
+    "question": "How do I clear a stale hold left by a crashed client?",
+    "expected_paths": ["booking-conflicts.md"]
+  },
+  {
+    "question": "How do I check the GitHub API rate limit budget for my token?",
+    "expected_paths": ["github-rate-limits.md"]
+  },
+  {
+    "question": "What retry policy applies to 403 and 429 responses from GitHub?",
+    "expected_paths": ["github-rate-limits.md"]
+  },
+  {
+    "question": "Why does the pipeline graph show a job with no incoming edge?",
+    "expected_paths": ["pipeline-graph-missing-edges.md"]
+  },
+  {
+    "question": "How do I clear the pipeline graph cache after fixing the needs list?",
+    "expected_paths": ["pipeline-graph-missing-edges.md"]
+  },
+  {
+    "question": "How do I load a locally built Docker image into a kind cluster?",
+    "expected_paths": ["deploy-to-kind.md"]
+  },
+  {
+    "question": "What does ErrImageNeverPull mean when deploying to kind?",
+    "expected_paths": ["deploy-to-kind.md"]
+  },
+  {
+    "question": "How do I ignore a field that a webhook changes in an Argo CD application?",
+    "expected_paths": ["argo-cd-out-of-sync.md"]
+  },
+  {
+    "question": "What is the difference between OutOfSync and Degraded in Argo CD?",
+    "expected_paths": ["argo-cd-out-of-sync.md"]
+  },
+  {
+    "question": "What does too many clients already mean for PostgreSQL?",
+    "expected_paths": ["postgres-connection-errors.md"]
+  },
+  {
+    "question": "What should I check when PostgreSQL reports password authentication failed for user app?",
+    "expected_paths": ["postgres-connection-errors.md"]
+  },
+  {
+    "question": "How do I store a rotated GitHub token in the CI secret store?",
+    "expected_paths": ["rotate-github-token.md"]
+  },
+  {
+    "question": "When should I revoke the old GitHub token after rotating it?",
+    "expected_paths": ["rotate-github-token.md"]
+  },
+  {
+    "question": "How often should the incident channel be updated for a SEV1 incident?",
+    "expected_paths": ["incident-severity-levels.md"]
+  },
+  {
+    "question": "How quickly must on-call be paged for a SEV2 incident?",
+    "expected_paths": ["incident-severity-levels.md"]
+  },
+  {
+    "question": "What is the capital of France?",
+    "expect_refusal": true
+  },
+  {
+    "question": "How do I bake sourdough bread at home?",
+    "expect_refusal": true
+  },
+  {
+    "question": "Who won the football World Cup in 2018?",
+    "expect_refusal": true
+  },
+  {
+    "question": "Write a short poem about the ocean.",
+    "expect_refusal": true
+  }
+]

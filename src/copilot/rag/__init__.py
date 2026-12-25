@@ -1,0 +1,1 @@
+"""Grounded prompt construction, citation handling, and answer generation."""
